@@ -22,30 +22,42 @@ a Full Stack Developer with a degree in Software Engineering from UOB. I enjoy b
 
 <img src="divider.png" width="100%" height="2" alt="">
 
+
 ### Featured Projects
+
+#### [Guidely](https://github.com/fatemayaqoob/guidely)
+A bilingual AI-powered knowledge assistant that allows users to ask questions, search documents, and receive context-aware answers with source references. Built with local LLM integration, semantic search, and support for both Arabic and English.
+
+<sub>`PYTHON` · `FASTAPI` · `REACT` · `VITE` · `OLLAMA` · `LLM INTEGRATION`</sub>
+
+
+<p align="center">
+  <img src="guidelyENG.png" alt="Guidely ENG knowledge assistant" width="600">
+  <img src="guidelyAR.png" alt="Guidely AR knowledge assistant" width="600">
+
+</p>
+
 
 #### [mini-framework (OrchidJS)](https://github.com/fatemayaqoob/mini-framework)
 A JavaScript framework I built from scratch, with virtual DOM rendering, diffing, state management, and routing. It's the foundation for my Bomberman game, and the project I'm proudest of.
 
-<sub>`JAVASCRIPT` · `FRAMEWORK DESIGN` . `HTML` . `CSS`</sub>
+<sub>`JAVASCRIPT` · `FRAMEWORK DESIGN` · `HTML` · `CSS`</sub>
+
+<p align="center">
+  <img src="orchidjs.png" alt="TodoMVC app made with mini framework" width="600">
+</p>
 
 #### [Bomberman-DOM](https://github.com/fatemayaqoob/bomberman)
 A multiplayer browser game inspired by the classic Bomberman, built on my own framework, [OrchidJS](https://github.com/fatemayaqoob/mini-framework).
 
-<sub>`JAVASCRIPT` · `GAME DEVELOPMENT` . `SYSTEM DESIGN` . `FRAMEWORK DESIGN` </sub>
+<sub>`JAVASCRIPT` · `GAME DEVELOPMENT` · `SYSTEM DESIGN` · `FRAMEWORK DESIGN`</sub>
 
 <p align="center">
   <img src="nickname.png" alt="Bomberman-DOM entry screen" width="600">
-
   <img src="lobby.png" alt="Bomberman-DOM lobby screen" width="600">
-
   <img src="game.png" alt="Bomberman-DOM game screen" width="600">
 </p>
 
-#### [Boosted](https://github.com/fatemayaqoob/Boosted)
-A gamified take on the 01 curriculum "Forum" project, it is a web forum where users can connect through posts, likes and comments in spcified categories.
-
-<sub>`GO` . `SQL` . `FRONTEND` . `BACKEND` . `HTML` . `CSS` . `DOCKER`</sub>
 
 <img src="divider.png" width="100%" height="2" alt="">
 
